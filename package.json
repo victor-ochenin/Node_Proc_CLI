@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "taskkill": "^5.0.0",
+    "tasklist": "^5.0.0"
+  }
+}
